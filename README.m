@@ -55,7 +55,5 @@ An AI-powered solution developed as part of a hackathon project.
 - Building practical projects using emerging technologies.
 - Preparing for software development and AI/ML opportunities.
 
-## Let's Connect
-
 I am always interested in connecting with developers, collaborating on innovative projects and exploring opportunities in technology.
 
